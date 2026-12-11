@@ -1,0 +1,9 @@
+monitor:
+  interval: 2
+  log_file: "./logs/usb.log"
+  notify: true
+  ignore:
+    - "Apple Internal Keyboard"
+    - "Apple T2 Controller"
+    - "Apple T2 Bus"
+    - "Apple T2 Security Chip"
